@@ -4,48 +4,45 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Guelaguetza Brand Colors - Deep Purple/Navy and Gold */
-  --background: oklch(0.97 0.005 280);
-  --foreground: oklch(0.15 0.05 280);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.15 0.05 280);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.15 0.05 280);
+  /* Guelaguetza: tinta del logo (#281e47) llevada casi a negro, tinta clara, dorado solo para la acción */
+  --background: #110d20;
+  --foreground: #f3f2f5;
+  --card: #1a1530;
+  --card-foreground: #f3f2f5;
+  --popover: #1a1530;
+  --popover-foreground: #f3f2f5;
 
-  /* Primary: Vibrant Blue (#0b4681) */
-  --primary: #0b4681;
-  --primary-foreground: oklch(0.98 0.01 80);
+  --primary: #f3f2f5;
+  --primary-foreground: #110d20;
 
-  /* Secondary: Light Gray */
-  --secondary: oklch(0.95 0.005 280);
-  --secondary-foreground: oklch(0.22 0.06 280);
+  --secondary: #241e3d;
+  --secondary-foreground: #f3f2f5;
 
-  --muted: oklch(0.92 0.005 280);
-  --muted-foreground: oklch(0.45 0.02 280);
+  --muted: #241e3d;
+  --muted-foreground: #a9a6be;
 
-  /* Accent: Gold (#C9A95F) */
-  --accent: oklch(0.72 0.12 85);
-  --accent-foreground: oklch(0.15 0.05 280);
+  --accent: #d2ad62;
+  --accent-foreground: #110d20;
 
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.88 0.01 280);
-  --input: oklch(0.88 0.01 280);
-  --ring: oklch(0.72 0.12 85);
-  --chart-1: oklch(0.22 0.06 280);
-  --chart-2: oklch(0.72 0.12 85);
-  --chart-3: oklch(0.50 0.02 280);
-  --chart-4: oklch(0.35 0.06 280);
-  --chart-5: oklch(0.80 0.10 85);
-  --radius: 0.5rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.15 0.05 280);
-  --sidebar-primary: oklch(0.22 0.06 280);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.95 0.005 280);
-  --sidebar-accent-foreground: oklch(0.22 0.06 280);
-  --sidebar-border: oklch(0.88 0.01 280);
-  --sidebar-ring: oklch(0.72 0.12 85);
+  --destructive: #e0645a;
+  --destructive-foreground: #110d20;
+  --border: #2e2749;
+  --input: #2e2749;
+  --ring: #d2ad62;
+  --chart-1: #f3f2f5;
+  --chart-2: #d2ad62;
+  --chart-3: #a9a6be;
+  --chart-4: #6e6896;
+  --chart-5: #e6cf9c;
+  --radius: 0rem;
+  --sidebar: #1a1530;
+  --sidebar-foreground: #f3f2f5;
+  --sidebar-primary: #d2ad62;
+  --sidebar-primary-foreground: #110d20;
+  --sidebar-accent: #241e3d;
+  --sidebar-accent-foreground: #f3f2f5;
+  --sidebar-border: #2e2749;
+  --sidebar-ring: #d2ad62;
 }
 
 .dark {
@@ -84,9 +81,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-dm-sans), 'DM Sans', sans-serif;
-  --font-serif: var(--font-playfair), 'Playfair Display', serif;
-  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --font-sans: 'Schibsted Grotesk', system-ui, sans-serif;
+  --font-serif: 'Schibsted Grotesk', system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -137,23 +133,4 @@
   body {
     @apply bg-background text-foreground;
   }
-}
-
-/* Decorative swirl background pattern */
-.bg-swirl {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cpath d='M200 50 Q350 100 300 200 Q250 300 200 350 Q150 300 100 200 Q50 100 200 50' fill='none' stroke='%23231F3D' stroke-width='0.5' opacity='0.03'/%3E%3C/svg%3E");
-  background-repeat: repeat;
-}
-
-/* Elegant gradient overlays */
-.bg-gradient-elegant {
-  background: linear-gradient(135deg, rgba(35, 31, 61, 0.02) 0%, rgba(201, 169, 95, 0.02) 100%);
-}
-
-/* Text gradient for headings */
-.text-gradient {
-  background: linear-gradient(135deg, #231F3D 0%, #4A4168 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
 }

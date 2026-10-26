@@ -21,27 +21,27 @@ interface ChatOption {
 const marketingTips: ChatOption[] = [
     {
         id: "redes",
-        label: "📱 Redes Sociales",
+        label: "Redes Sociales",
         response: "¡Las redes sociales son clave! Aquí algunos tips:\n\n• Publica consistentemente (3-5 veces por semana)\n• Usa contenido visual atractivo\n• Interactúa con tu audiencia respondiendo comentarios\n• Aprovecha las Stories y Reels para mayor alcance\n• Analiza tus métricas para optimizar",
     },
     {
         id: "seo",
-        label: "🔍 SEO y Posicionamiento",
+        label: "SEO y Posicionamiento",
         response: "El SEO es fundamental para ser encontrado:\n\n• Investiga palabras clave relevantes para tu negocio\n• Optimiza títulos y descripciones de tu web\n• Crea contenido de valor regularmente\n• Mejora la velocidad de carga de tu sitio\n• Consigue enlaces de calidad hacia tu web",
     },
     {
         id: "publicidad",
-        label: "📢 Publicidad Digital",
+        label: "Publicidad Digital",
         response: "Maximiza tu inversión en publicidad:\n\n• Define claramente tu público objetivo\n• Empieza con presupuestos pequeños y escala\n• A/B testing en todos tus anuncios\n• Usa retargeting para recuperar visitantes\n• Mide el ROI de cada campaña",
     },
     {
         id: "branding",
-        label: "🎨 Branding",
+        label: "Branding",
         response: "Tu marca es tu identidad:\n\n• Define tu propuesta de valor única\n• Mantén consistencia en todos los canales\n• Cuenta una historia que conecte emocionalmente\n• Invierte en diseño profesional\n• Escucha y adapta según el feedback de clientes",
     },
     {
         id: "email",
-        label: "✉️ Email Marketing",
+        label: "Email Marketing",
         response: "El email sigue siendo muy efectivo:\n\n• Construye tu lista de forma orgánica\n• Segmenta a tu audiencia\n• Personaliza los asuntos de tus emails\n• Ofrece valor, no solo promociones\n• Automatiza secuencias de bienvenida y seguimiento",
     },
 ]
@@ -54,12 +54,20 @@ export function Chatbot() {
     const [messages, setMessages] = useState<Message[]>([
         {
             id: 1,
-            text: "¡Hola! 👋 Soy el asistente de Guelaguetza. ¿En qué tema de marketing digital te gustaría recibir tips?",
+            text: "¡Hola! Soy el asistente de Guelaguetza. ¿En qué tema de marketing digital te gustaría recibir tips?",
             isBot: true,
             options: marketingTips,
         },
     ])
     const [isTyping, setIsTyping] = useState(false)
+    // El botón aparece cuando ya pasó la portada (ahí la acción principal está abajo a la derecha).
+    const [pastHero, setPastHero] = useState(false)
+    useEffect(() => {
+        const onScroll = () => setPastHero(window.scrollY > window.innerHeight * 0.75)
+        onScroll()
+        window.addEventListener("scroll", onScroll, { passive: true })
+        return () => window.removeEventListener("scroll", onScroll)
+    }, [])
     const messagesEndRef = useRef<HTMLDivElement>(null)
 
     const scrollToBottom = () => {
@@ -114,7 +122,7 @@ export function Chatbot() {
         setMessages([
             {
                 id: 1,
-                text: "¡Hola! 👋 Soy el asistente de Guelaguetza. ¿En qué tema de marketing digital te gustaría recibir tips?",
+                text: "¡Hola! Soy el asistente de Guelaguetza. ¿En qué tema de marketing digital te gustaría recibir tips?",
                 isBot: true,
                 options: marketingTips,
             },
@@ -126,7 +134,9 @@ export function Chatbot() {
             {/* Floating Chat Button */}
             <motion.button
                 onClick={() => setIsOpen(!isOpen)}
-                className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg hover:shadow-xl transition-shadow"
+                className="chat-fab fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg hover:shadow-xl"
+                data-hidden={!pastHero && !isOpen}
+                tabIndex={!pastHero && !isOpen ? -1 : 0}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 aria-label={isOpen ? "Cerrar chat" : "Abrir chat"}

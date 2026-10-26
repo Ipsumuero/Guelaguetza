@@ -10,3 +10,19 @@ node_modules/
 .next/
 .env*.local
 .DS_Store
+
+# Cloudflare / OpenNext
+.open-next
+.wrangler
+.dev.vars
+
+# Revisiones de diseño (capturas locales)
+.taste-skill
+
+# Fotos originales (las versiones para web están en public/assets/archivo)
+fotos historicas/
+_respaldo-antes-del-rediseno/
+guelaguetza claud/
+
+# TypeScript
+*.tsbuildinfo

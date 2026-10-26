@@ -1,52 +1,53 @@
 import React from "react"
-import type { Metadata, Viewport } from 'next'
-import { DM_Sans, Playfair_Display } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
-import Script from 'next/script'
-import './globals.css'
+import type { Metadata, Viewport } from "next"
+import { Analytics } from "@vercel/analytics/next"
+import "./globals.css"
+import "./site.css"
 
-const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-dm-sans" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 
 export const metadata: Metadata = {
-  title: 'Guelaguetza | Agencia de Marketing Digital, Eventos y Promociones',
-  description: 'Agencia de marketing digital con más de 30 años de experiencia en México. Expertos en estrategias digitales, organización de eventos, promociones y posicionamiento de marca. Creatividad y resultados.',
-  applicationName: 'Guelaguetza Marketing',
-  authors: [{ name: 'Guelaguetza' }],
-  generator: 'Next.js',
-  keywords: ['marketing digital', 'agencia de marketing', 'eventos corporativos', 'promociones', 'publicidad', 'León', 'Guanajuato', 'México', 'SEO', 'redes sociales'],
-  referrer: 'origin-when-cross-origin',
-  creator: 'Guelaguetza Team',
-  publisher: 'Guelaguetza',
+  metadataBase: new URL("https://guelaguetza-marketing.com"),
+  title: "Guelaguetza | Mercadotecnia, eventos y promociones en León",
+  description:
+    "Agencia de mercadotecnia, eventos y promociones en León, Guanajuato, desde 1992. Páginas web, posicionamiento en Google y en IA, y una auditoría gratuita de tu presencia digital.",
+  applicationName: "Guelaguetza Marketing",
+  authors: [{ name: "Guelaguetza" }],
+  generator: "Next.js",
+  keywords: ["marketing digital", "agencia de marketing", "eventos corporativos", "promociones", "publicidad", "León", "Guanajuato", "México", "SEO", "posicionamiento en IA", "redes sociales"],
+  referrer: "origin-when-cross-origin",
+  creator: "Guelaguetza",
+  publisher: "Guelaguetza",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  manifest: '/manifest.json',
+  manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
-    statusBarStyle: 'default',
-    title: 'Guelaguetza',
+    statusBarStyle: "black-translucent",
+    title: "Guelaguetza",
   },
   openGraph: {
-    title: 'Guelaguetza | Agencia de Marketing Digital y Eventos',
-    description: 'Transformamos marcas en experiencias memorables. Más de 30 años impulsando negocios con estrategias integrales de marketing, eventos y promociones.',
-    url: 'https://guelaguetza-marketing.com',
-    siteName: 'Guelaguetza',
-    locale: 'es_MX',
-    type: 'website',
+    title: "Guelaguetza | Mercadotecnia, eventos y promociones",
+    description:
+      "Desde 1992 poniendo marcas frente a la gente. Ahora también en Google y en la inteligencia artificial.",
+    url: "https://guelaguetza-marketing.com",
+    siteName: "Guelaguetza",
+    locale: "es_MX",
+    type: "website",
+    images: [{ url: "/assets/obra/valla-feria-guau-3x2.jpg", width: 1500, height: 1000, alt: "Valla móvil de Guelaguetza en una calle de León" }],
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Guelaguetza | Estrategias que Transforman Marcas',
-    description: 'Agencia líder en marketing digital, eventos y promociones en León, Gto.',
+    card: "summary_large_image",
+    title: "Guelaguetza | Mercadotecnia, eventos y promociones",
+    description: "Agencia de mercadotecnia, eventos y promociones en León, Gto.",
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#0f1b3d',
-  width: 'device-width',
+  themeColor: "#110d20",
+  width: "device-width",
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
@@ -55,43 +56,28 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MarketingAgency",
-  "name": "Guelaguetza",
-  "image": "https://guelaguetza-marketing.com/logo.png",
+  name: "Guelaguetza",
+  image: "https://guelaguetza-marketing.com/logo.png",
   "@id": "https://guelaguetza-marketing.com",
-  "url": "https://guelaguetza-marketing.com",
-  "telephone": "+524771397313",
-  "address": {
+  url: "https://guelaguetza-marketing.com",
+  telephone: "+524771397313",
+  email: "info@guelaguetzaonline.com",
+  foundingDate: "1992",
+  areaServed: "MX",
+  address: {
     "@type": "PostalAddress",
-    "streetAddress": "Libertad 209, Col. Centro",
-    "addressLocality": "León",
-    "addressRegion": "Guanajuato",
-    "postalCode": "37000",
-    "addressCountry": "MX"
+    addressLocality: "León",
+    addressRegion: "Guanajuato",
+    addressCountry: "MX",
   },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 21.1236,
-    "longitude": -101.6800
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "09:00",
-    "closes": "18:00"
-  },
-  "sameAs": [
+  sameAs: [
     "https://www.facebook.com/guelaguetza",
     "https://www.instagram.com/guelaguetza",
-    "https://www.linkedin.com/company/guelaguetza"
+    "https://www.linkedin.com/company/guelaguetza",
   ],
-  "priceRange": "$$",
-  "description": "Agencia de marketing digital, eventos y promociones con más de 30 años de experiencia transformando marcas en experiencias memorables."
+  priceRange: "$$",
+  description:
+    "Agencia de mercadotecnia, eventos y promociones en León, Guanajuato, desde 1992.",
 }
 
 export default function RootLayout({
@@ -100,15 +86,17 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es" className="scroll-smooth" suppressHydrationWarning>
-      <body className={`${dmSans.variable} ${playfair.variable} font-sans antialiased`} suppressHydrationWarning>
-        <Script
-          id="json-ld"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+    <html lang="es" suppressHydrationWarning>
+      <head>
+        {/* Schibsted Grotesk (SIL Open Font License), servida desde /public/fonts */}
+        <link rel="preload" href="/fonts/SchibstedGrotesk-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
+      <body className="site" suppressHydrationWarning>
+        {/* Datos estructurados en el HTML del servidor, donde Google y los motores de IA sí los leen */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
-        <Analytics />
+        {/* Las métricas de Vercel solo se cargan cuando el sitio corre en Vercel */}
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   )
