@@ -30,7 +30,7 @@ if(pas){
   if(quieto&&fijo===undefined)p=0;
   const cam=p*largo*.9;
   for(const el of cosas){
-   const z=+el.dataset.z+cam-(movil?600:900),x=+(el.dataset.x||0)*(movil?.45:1),y=+(el.dataset.y||0)*(movil?.6:1);
+   const z=+el.dataset.z+cam-(movil?600:900),x=+(el.dataset.x||0)*(movil?.22:1),y=+(el.dataset.y||0)*(movil?.6:1);
    const op=z>500?Math.max(0,1-(z-500)/260):z<-4200?0:1;
    el.style.transform=`translate3d(${x}px,${y}px,${z}px)`+(el.classList.contains('cuadro')?' translate(-50%,-50%)':'');
    el.style.opacity=op;el.style.visibility=op<.01?'hidden':'visible';
