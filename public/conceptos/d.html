@@ -24,12 +24,12 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.4vw,84
 .planes header{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:70px}
 .planes h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.4vw,80px);line-height:.95;letter-spacing:-.02em}
 .planes .sub{font-size:18px;line-height:1.5;max-width:36ch}
-.abanico{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;align-items:start}
-.carta{position:relative;border-radius:26px;padding:34px 34px 36px;background:var(--papel);isolation:isolate}
+.abanico{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;align-items:start;isolation:isolate}
+.carta{position:relative;border-radius:26px;padding:34px 34px 36px;background:var(--papel)}
 .carta::before,.carta::after{content:"";position:absolute;left:18px;right:18px;border-radius:26px;z-index:-1}
 .carta::before{bottom:-12px;top:12px;background:#dddeea}
 .carta::after{bottom:-24px;top:24px;left:36px;right:36px;background:#c9cbdb}
-.carta:nth-child(2){background:var(--marino);color:#fff;transform:translateY(-24px)}
+.carta:nth-child(2){background:var(--marino);color:#fff;top:-24px}
 .carta:nth-child(2)::before{background:#4a4170}.carta:nth-child(2)::after{background:#8084a8}
 .carta h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:38px;line-height:1}
 .precio{font-family:"Cormorant Garamond",serif;font-size:60px;line-height:1;margin:14px 0 2px}
@@ -46,7 +46,7 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.4vw,84
  .portada{max-width:none;right:var(--m);bottom:24px;padding:24px 22px 26px}
  h1{font-size:11.4vw}.portada p{font-size:17px}
  .planes{padding:84px var(--m)}.planes header{display:block;margin-bottom:40px}.planes h2{font-size:11vw;margin-bottom:16px}
- .abanico{grid-template-columns:1fr;gap:44px}.carta:nth-child(2){transform:none}
+ .abanico{grid-template-columns:1fr;gap:44px}.carta:nth-child(2){top:0}
  .final{display:none}
 }
 </style></head><body>
