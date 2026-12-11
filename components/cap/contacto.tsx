@@ -5,9 +5,14 @@ export function Contacto() {
   return (
     <section className="contacto" id="contacto" aria-labelledby="contacto-t" data-ink="claro">
       <div className="wrap contacto__cabeza">
-        <h2 id="contacto-t" data-reveal>
-          Tu negocio ya hace lo difícil. Deja que te encuentren.
-        </h2>
+        <div>
+          <h2 id="contacto-t" data-reveal>
+            Deja que te encuentren
+          </h2>
+          <p data-reveal style={{ ["--i" as string]: 1 }}>
+            Tu negocio ya hace lo difícil. Haz el test o escríbenos, y te contestamos por WhatsApp.
+          </p>
+        </div>
         <div className="contacto__acciones" data-reveal style={{ ["--i" as string]: 1 }}>
           <a className="btn btn--claro" href="#test">
             Haz el test gratis

@@ -7,7 +7,7 @@ export function Calle() {
     <section className="calle" id="calle-y-pantalla" aria-labelledby="calle-t">
       <div className="wrap mosaico">
         <div className="tile tile--titulo" data-reveal>
-          <h2 id="calle-t">Calle y pantalla: lo que una app no hace por ti</h2>
+          <h2 id="calle-t">Lo que una app no hace por ti</h2>
         </div>
 
         <figure className="tile tile--foto" data-reveal="foto">

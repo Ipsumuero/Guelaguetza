@@ -22,7 +22,6 @@
   --negro: #0a0a0a;
   --blanco: #ffffff;
 
-  --font: var(--font-epilogue), "Epilogue", system-ui, sans-serif;
   --step-small: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
   --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
   --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
@@ -39,6 +38,7 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body.cap {
+  --font: var(--font-epilogue), "Epilogue", system-ui, sans-serif;
   margin: 0;
   background: var(--cielo);
   color: var(--negro);
@@ -136,7 +136,8 @@ body.cap {
   display: flex; flex-direction: column;
   padding: clamp(24px, 4vw, 48px) 20px 24px;
 }
-.portada__titulo { font-size: clamp(2.35rem, 9.6vw, 8.25rem); max-width: 11ch; }
+.portada__titulo { font-size: 8vw; }
+.portada__titulo span { display: block; white-space: nowrap; }
 .portada__lede { margin-top: 24px; max-width: 46ch; font-size: var(--step-body); }
 .portada__acciones { margin-top: auto; padding-top: 32px; display: flex; flex-wrap: wrap; gap: 10px; }
 .portada__menu ul { display: grid; gap: 0; border-radius: var(--r); overflow: hidden; }
@@ -153,6 +154,7 @@ body.cap {
   .portada__vista { min-height: 0; }
   .portada__marca { margin: 28px 0 0 28px; }
   .portada__texto { padding: clamp(28px, 6vh, 72px) 28px 36px; }
+  .portada__titulo { font-size: min(7.2vw, 8.25rem); }
   .portada__lede { font-size: var(--step-lead); line-height: 1.4; }
   .portada__menu ul { height: 100%; grid-template-rows: repeat(5, 1fr); }
   .portada__menu a { height: 100%; font-size: 1rem; }
@@ -170,7 +172,7 @@ body.cap {
 .marcas__pista { display: flex; flex-shrink: 0; }
 .marcas__pista li {
   font-weight: 900; letter-spacing: -0.04em; line-height: 1;
-  font-size: clamp(3rem, 15vw, 8vw); white-space: nowrap;
+  font-size: 15vw; white-space: nowrap;
   display: flex; align-items: center;
 }
 .marcas__pista li::after {
@@ -200,7 +202,7 @@ body.cap {
   gap: 24px;
   padding: 72px var(--m);
 }
-.archivo__titulo { grid-area: titulo; font-size: clamp(1.75rem, 1.1rem + 2.4vw, 3rem); max-width: 18ch; }
+.archivo__titulo { grid-area: titulo; font-size: clamp(1.75rem, 1.2rem + 1.2vw, 2.25rem); max-width: 26ch; }
 .archivo__foto { grid-area: foto; justify-self: center; width: min(100%, 88vw); }
 .archivo__foto img { width: 100%; height: auto; max-height: 62svh; object-fit: cover; }
 .archivo__texto { grid-area: texto; max-width: 40ch; }
@@ -210,9 +212,9 @@ body.cap {
     grid-template-columns: 1fr minmax(0, 52vw) 1fr;
     grid-template-rows: auto 1fr auto;
     grid-template-areas:
-      "titulo foto ."
-      ".      foto ."
-      "texto  foto liga";
+      "titulo titulo titulo"
+      ".      foto   ."
+      "texto  foto   liga";
     gap: 32px;
     padding: 96px var(--m);
     align-items: start;
@@ -230,7 +232,7 @@ body.cap {
 .mosaico { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
 .tile { border-radius: var(--r); padding: 24px; position: relative; overflow: hidden; }
 .tile--titulo { grid-column: span 2; background: var(--arena-2); }
-.tile--titulo h2 { font-size: clamp(2.1rem, 8.6vw, 4.6vw); max-width: 14ch; }
+.tile--titulo h2 { font-size: clamp(2.1rem, 8.6vw, 4.4vw); max-width: 16ch; }
 .tile--foto { grid-column: span 2; aspect-ratio: 4 / 3; padding: 0; }
 .tile--foto img, .tile--foto2 img { object-fit: cover; transition: transform 1.2s var(--ease-out); }
 .tile--foto:hover img, .tile--foto2:hover img { transform: scale(1.04); }
@@ -267,6 +269,7 @@ body.cap {
   .tile--foto2 { grid-column: 1 / 4; grid-row: 7 / 11; }
   .tile--cielo { grid-column: 4 / 7; grid-row: 7 / 11; }
   .tile--lista li { font-size: 1.25rem; }
+  .tile--frase p { font-size: clamp(1.25rem, 0.8rem + 0.9vw, 1.6rem); }
 }
 
 /* ==========================================================================
@@ -274,7 +277,7 @@ body.cap {
    ========================================================================== */
 .test { background: var(--cielo); padding-block: clamp(72px, 10vw, 160px); }
 .test__grid { display: grid; gap: 32px; }
-.test__cabeza h2 { font-size: var(--step-head); max-width: 12ch; }
+.test__cabeza h2 { font-size: var(--step-head); max-width: 18ch; }
 .test__intro { margin-top: 24px; max-width: 40ch; font-size: var(--step-lead); line-height: 1.35; }
 .test__tablero { background: var(--cielo-2); border-radius: var(--r); padding: clamp(20px, 3vw, 40px); min-height: 460px; display: flex; }
 .test__tablero > * { width: 100%; }
@@ -332,7 +335,7 @@ body.cap {
    Planes: escalones que suben como barras, y el anuncio suelto como boleto
    ========================================================================== */
 .planes { background: var(--tinta); color: var(--papel); padding-block: clamp(72px, 10vw, 160px); }
-.planes__titulo { font-size: var(--step-head); max-width: 10ch; margin-bottom: 40px; }
+.planes__titulo { font-size: var(--step-head); max-width: 16ch; margin-bottom: 40px; }
 .escalera { display: grid; gap: var(--gap); }
 .escalon { border-radius: var(--r); overflow: hidden; color: var(--negro); display: flex; flex-direction: column; }
 .escalon__cuerpo { padding: 28px; flex: 1; }
@@ -424,13 +427,14 @@ body.cap {
 }
 .cartel__nombre {
   font-weight: 900; letter-spacing: -0.045em; line-height: .92;
-  font-size: clamp(2.4rem, 12.5vw, 9.4vw);
+  font-size: 12vw;
 }
 .cartel__dato { font-size: 0.9375rem; font-weight: 500; margin: 4px 0 18px; }
 .cartel li a:hover { color: var(--blanco); }
 .servicios__nota { margin-top: 40px; max-width: 60ch; font-size: var(--step-lead); line-height: 1.35; }
 @media (min-width: 761px) {
   .cartel li a { grid-template-columns: 1fr auto; align-items: baseline; gap: 24px; }
+  .cartel__nombre { font-size: 9.4vw; }
   .cartel__dato { font-size: 1.25rem; margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
 }
 
@@ -439,7 +443,7 @@ body.cap {
    ========================================================================== */
 .eventos { background: var(--cielo); }
 .eventos__cabeza { padding-block: clamp(72px, 9vw, 140px) 48px; display: grid; gap: 20px; }
-.eventos__cabeza h2 { font-size: var(--step-head); max-width: 12ch; }
+.eventos__cabeza h2 { font-size: var(--step-head); max-width: 14ch; }
 .eventos__cabeza p { font-size: var(--step-lead); line-height: 1.35; max-width: 44ch; }
 .carpeta { position: relative; color: var(--negro); padding-bottom: 48px; }
 .carpeta:first-child { color: var(--papel); }
@@ -510,7 +514,7 @@ body.cap {
    ========================================================================== */
 .preguntas { background: var(--arena); padding-block: clamp(72px, 10vw, 160px); }
 .preguntas__grid { display: grid; gap: 32px; }
-.preguntas h2 { font-size: clamp(2.4rem, 9vw, 4vw); max-width: 9ch; }
+.preguntas h2 { font-size: clamp(2.4rem, 9vw, 4vw); max-width: 11ch; }
 .fichas { display: grid; gap: 6px; }
 .ficha { background: var(--arena-2); border-radius: var(--r); transition: background-color .25s ease; }
 .ficha summary {
@@ -542,14 +546,15 @@ body.cap {
    ========================================================================== */
 .contacto { background: var(--rosa); color: var(--blanco); padding-top: clamp(72px, 10vw, 160px); }
 .contacto__cabeza { display: grid; gap: 28px; padding-bottom: 48px; }
-.contacto__cabeza h2 { font-size: var(--step-head); max-width: 14ch; }
+.contacto__cabeza h2 { font-size: var(--step-head); max-width: 16ch; }
+.contacto__cabeza p { margin-top: 20px; font-size: var(--step-lead); line-height: 1.35; max-width: 40ch; }
 .renglones li { min-height: 84px; display: flex; align-items: flex-end; padding: 0 var(--m) 14px; }
 .renglones li:nth-child(odd) { background: var(--rosa-2); }
 .renglones a, .renglones span {
-  font-size: clamp(1.5rem, 7.4vw, 5.5vw); line-height: 1; letter-spacing: -0.03em;
+  font-size: 7.4vw; line-height: 1; letter-spacing: -0.03em;
   text-decoration: none; overflow-wrap: anywhere;
 }
-.renglones li:nth-child(3) a { font-size: clamp(1.25rem, 5.6vw, 5.2vw); }
+.renglones li:nth-child(3) a { font-size: 5.2vw; }
 .renglones a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 .renglones__hola { background: var(--tinta) !important; }
 .renglones__hola a { display: flex; align-items: center; gap: 24px; }
@@ -563,6 +568,8 @@ body.cap {
 @media (min-width: 761px) {
   .contacto__cabeza { grid-template-columns: 1fr auto; align-items: end; }
   .renglones li { min-height: 150px; padding-bottom: 24px; }
+  .renglones a, .renglones span { font-size: 5.5vw; }
+  .renglones li:nth-child(3) a { font-size: 5.2vw; }
 }
 
 /* ==========================================================================

@@ -23,7 +23,7 @@ export function Portada() {
 
         <div className="portada__texto">
           <h1 className="portada__titulo">
-            Calle y pantalla <span className="nowrap">desde 1992</span>
+            <span>Calle y pantalla</span> <span>desde 1992</span>
           </h1>
           <p className="portada__lede">
             Tú atiendes tu negocio. Nosotros nos encargamos de que te encuentren: mercadotecnia, eventos y promociones

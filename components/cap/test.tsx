@@ -96,11 +96,11 @@ export function Test() {
       <div className="wrap test__grid">
         <div className="test__cabeza">
           <h2 id="test-t" data-reveal>
-            ¿Qué tan listo está tu negocio para vender más?
+            ¿Qué tan listo está tu negocio?
           </h2>
           <p className="test__intro" data-reveal style={{ ["--i" as string]: 1 }}>
-            Contesta 10 preguntas en 3 minutos y recibe al momento tu calificación y tres recomendaciones para tu
-            negocio. Sin costo y sin compromiso.
+            Contesta 10 preguntas en 3 minutos y recibe al momento tu calificación y tres recomendaciones para vender
+            más. Sin costo y sin compromiso.
           </p>
         </div>
 
