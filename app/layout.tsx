@@ -2,14 +2,17 @@ import React from "react"
 import type { Metadata, Viewport } from "next"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
-import "./site.css"
+import "./capitulos.css"
+import { Epilogue } from "next/font/google"
+
+const epilogue = Epilogue({ subsets: ["latin"], weight: ["400", "500", "900"], display: "swap", variable: "--font-epilogue" })
 
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://guelaguetza-marketing.com"),
   title: "Guelaguetza | Mercadotecnia, eventos y promociones en León",
   description:
-    "Agencia de mercadotecnia, eventos y promociones en León, Guanajuato, desde 1992. Páginas web, posicionamiento en Google y en IA, y una auditoría gratuita de tu presencia digital.",
+    "Agencia de mercadotecnia, eventos y promociones en León, Guanajuato, desde 1992. Páginas web, posicionamiento en Google y en IA, y un test gratuito para saber qué tan listo está tu negocio para vender más.",
   applicationName: "Guelaguetza Marketing",
   authors: [{ name: "Guelaguetza" }],
   generator: "Next.js",
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#110d20",
+  themeColor: "#cbe4f2",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -87,11 +90,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" suppressHydrationWarning>
-      <head>
-        {/* Schibsted Grotesk (SIL Open Font License), servida desde /public/fonts */}
-        <link rel="preload" href="/fonts/SchibstedGrotesk-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-      </head>
-      <body className="site" suppressHydrationWarning>
+      <body className={`cap ${epilogue.variable}`} suppressHydrationWarning>
         {/* Datos estructurados en el HTML del servidor, donde Google y los motores de IA sí los leen */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}

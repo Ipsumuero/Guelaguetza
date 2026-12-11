@@ -10,10 +10,11 @@ export function wa(text: string) {
   return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`
 }
 
+// Navegación: cada enlace lleva el color del capítulo al que lleva (de claro a oscuro).
 export const LINKS = [
-  { label: "Auditoría", href: "#auditoria" },
-  { label: "Eventos", href: "#eventos" },
-  { label: "Servicios", href: "#servicios" },
-  { label: "Paquete", href: "#paquete" },
-  { label: "Contacto", href: "#contacto" },
+  { label: "Test gratis", href: "#test", color: "var(--cielo)", ink: "var(--negro)" },
+  { label: "Servicios", href: "#servicios", color: "var(--arena)", ink: "var(--negro)" },
+  { label: "Eventos", href: "#eventos", color: "var(--naranja)", ink: "var(--negro)" },
+  { label: "Contacto", href: "#contacto", color: "var(--rosa)", ink: "var(--blanco)" },
+  { label: "Planes", href: "#planes", color: "var(--tinta)", ink: "var(--papel)" },
 ]
