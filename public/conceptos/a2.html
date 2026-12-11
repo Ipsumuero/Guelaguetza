@@ -4,18 +4,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="base.css">
 <style>
-.hero{position:relative;height:100svh;min-height:780px;overflow:hidden;background:#fff}
+.hero{position:relative;height:100svh;min-height:780px;overflow:hidden;background:#f0f0f3}
 /* el nombre lleno de fotos: el momento wow */
 .nombre{position:absolute;left:-.04em;top:96px;bottom:0;font-family:Anton;font-size:min(14vw,206px);line-height:.8;writing-mode:sideways-lr;letter-spacing:-.01em;z-index:2;
  background:url(/assets/archivo/equipo-promotores-2015.jpg) 50% 50%/cover;-webkit-background-clip:text;background-clip:text;color:transparent} /* taste-skill-ignore: letras rellenas de una foto real, no degradado */
 .trazo{position:absolute;left:20%;top:5%;width:74%;z-index:1;fill:none;stroke:var(--lila-2);stroke-width:30;stroke-linecap:round}
 .collage{position:absolute;left:25%;right:var(--m);top:104px;height:54%;z-index:3}
-.collage figure{position:absolute;overflow:hidden}
+.collage{perspective:1500px}
+.collage figure{position:absolute;overflow:hidden;transform-style:preserve-3d}
 .collage img{width:100%;height:100%;object-fit:cover}
-.fa{left:4%;top:6%;width:46%;aspect-ratio:3/2;transform:rotate(-2deg)}
-.fb{left:47%;top:0;width:30%;aspect-ratio:4/3;transform:rotate(3deg)}
-.fc{right:0;top:36%;width:27%;aspect-ratio:4/3;transform:rotate(-4deg)}
-.sello{position:absolute;left:41%;top:62%;width:104px;height:104px;border-radius:50%;background:var(--marino);color:#fff;display:grid;place-content:center;text-align:center;font-size:14px;z-index:5;line-height:1.1}
+.fa{left:4%;top:8%;width:44%;aspect-ratio:3/2;transform:rotateY(16deg) rotateZ(-1deg)}
+.fb{left:52%;top:0;width:26%;aspect-ratio:4/3;transform:rotateY(-10deg) rotateZ(1.5deg)}
+.fc{right:0;top:40%;width:24%;aspect-ratio:4/3;transform:rotateY(-22deg) rotateZ(-2deg)}
+.sello{position:absolute;left:43%;top:70%;width:104px;height:104px;border-radius:50%;background:var(--marino);color:#fff;display:grid;place-content:center;text-align:center;font-size:14px;z-index:5;line-height:1.1}
 .sello b{display:block;font-family:Anton;font-size:38px;font-weight:400}
 h1{position:absolute;right:var(--m);bottom:64px;font-family:Anton;font-weight:400;font-size:min(5.4vw,80px);line-height:.92;text-transform:uppercase;text-align:right;letter-spacing:-.005em;z-index:6}
 .texto{position:absolute;left:calc(var(--m) + min(14vw,206px)*.82);bottom:64px;width:min(27vw,380px);z-index:6}
