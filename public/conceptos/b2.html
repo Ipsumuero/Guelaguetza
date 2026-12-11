@@ -23,6 +23,7 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.6vw,84
 .planes header{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:64px}
 .planes h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.4vw,80px);line-height:.95;letter-spacing:-.02em}
 .planes .sub{font-size:18px;line-height:1.5;color:var(--lila-2);max-width:36ch}
+.planes header,.abanico{position:relative;z-index:2}
 .abanico{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
 .carta{border-radius:22px;padding:34px 34px 36px;color:var(--marino);background:#fff}
 .carta:nth-child(1){transform:translateY(44px) rotate(-2deg)}
@@ -51,7 +52,7 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.6vw,84
 @media (prefers-reduced-motion:reduce){.g3__mundo{animation:none}}
 @media (max-width:760px){.g3__mundo{width:88vw}}
 </style></head><body>
-<section class="hero grano grano--claro trazos-lila">
+<section class="hero trazos-lila"><div class="ruido"></div>
  <header class="barra"><img src="/marca/logo-claro.png" alt="Grupo Guelaguetza"><nav><a href="#test">Test gratis</a><a href="#planes">Planes</a><a href="#eventos">Eventos</a><a href="#contacto">Contacto</a></nav><a href="#contacto" class="btn btn--lila">WhatsApp</a></header>
  <div id="g"></div><p id="estado" style="position:absolute;left:0;top:0;opacity:0">cargando</p>
  <figure class="tarjeta t1"><img src="/assets/archivo/equipo-promotores-2015.jpg" alt="Equipo de promotores, 2015"></figure>
@@ -59,7 +60,7 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:min(5.6vw,84
  <div class="texto"><h1>Tu marca, frente a la gente</h1><p>Mercadotecnia, eventos y promociones en León desde 1992, y ahora también en Google, redes e inteligencia artificial.</p><div><a href="#contacto" class="btn btn--lila">Haz el test gratis</a><a href="#contacto" class="btn btn--blanco">WhatsApp</a></div></div>
  <div class="cinta"><b>Han confiado en nosotros</b><span>Telcel</span><span>Pepsico</span><span>Sony</span><span>LG</span><span>P&amp;G</span><span>Ferrero</span><span>Bayer</span><span>Herdez</span><span>Halls</span><span>Henkel</span><span>Femsa</span><span>Smart Fit</span></div>
 </section>
-<section class="planes grano grano--claro trazos-lila" id="planes">
+<section class="planes trazos-lila" id="planes"><div class="ruido"></div>
  <header><h2>Elige cómo<br>quieres crecer</h2><p class="sub">Sin costo de entrada. Cada plan dice primero lo que ganas y después lo que incluye.</p></header>
  <div class="abanico"><article class="carta"><h3>Presencia</h3><p class="precio">$500<span>al mes</span></p><p class="res">Que te encuentren en Google y en la IA con una página que atiende a tus clientes todo el día.</p><ul><li>Página adaptada a celular</li><li>Dominio a tu nombre por un año</li><li>Alta en Google y buscadores de IA</li><li>WhatsApp, Google Maps y chatbot 24/7</li></ul><a href="#contacto" class="btn btn--marino">Quiero mi página</a></article><article class="carta"><h3>Redes</h3><p class="precio">$3,500<span>al mes</span></p><p class="res">Que tu negocio se vea activo y profesional en redes todo el mes.</p><ul><li>25 diseños para redes al mes</li><li>Página informativa y su mantenimiento</li><li>Pagando 6 meses, un video anuncio de regalo cada mes</li></ul><a href="#contacto" class="btn btn--marino">Quiero el plan Redes</a></article><article class="carta"><h3>Video</h3><p class="precio">$6,900<span>al mes</span></p><p class="res">Que tu marca se mueva donde la gente más mira: en video.</p><ul><li>15 videos cortos editados al mes</li><li>Un anuncio de hasta 1 minuto al mes</li><li>Página informativa y su mantenimiento</li></ul><a href="#contacto" class="btn btn--lila">Quiero el plan Video</a></article></div>
 </section>
