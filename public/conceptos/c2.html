@@ -5,10 +5,11 @@
 <link rel="stylesheet" href="base.css">
 <style>
 html,body{background:var(--lila-3)}
-.hero{position:relative;min-height:100svh;padding:150px var(--m) 0;display:grid;grid-template-columns:1fr 1.05fr;grid-template-rows:1fr auto;column-gap:40px;overflow:hidden;background-color:var(--lila-3)}
+.hero{position:relative;min-height:100svh;padding:150px var(--m) 0;display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:1fr auto;column-gap:40px;overflow:hidden;background-color:var(--lila-3)}
 .izq{align-self:center;padding-bottom:40px}
-h1{font-weight:900;font-stretch:68%;font-size:min(6.6vw,104px);line-height:.92;letter-spacing:-.02em;text-transform:uppercase}
+h1{font-weight:900;font-stretch:68%;font-size:min(5.7vw,86px);line-height:.92;letter-spacing:-.02em;text-transform:uppercase}
 h1 .foto{display:inline-block;height:.74em;width:1.9em;border-radius:999px;overflow:hidden;vertical-align:-.02em;margin:0 .04em}
+h1 .linea{white-space:nowrap}
 h1 .foto img{width:100%;height:100%;object-fit:cover}
 .izq p{font-size:19px;line-height:1.5;max-width:40ch;margin:30px 0 28px}
 .izq p b{font-weight:600}
@@ -36,7 +37,7 @@ h1 .foto img{width:100%;height:100%;object-fit:cover}
 .detalle p{font-size:18px;line-height:1.5;max-width:40ch;margin-bottom:22px}
 @media (max-width:760px){
  .hero{grid-template-columns:1fr;padding-top:104px}
- h1{font-size:12.6vw}
+ h1{font-size:11.2vw}
  .der{order:-1;margin:0 4vw 18px}
  .izq{padding-bottom:10px}
  .cinta{font-size:13px;gap:24px}.cinta span{font-size:18px}
@@ -46,7 +47,7 @@ h1 .foto img{width:100%;height:100%;object-fit:cover}
 </style></head><body>
 <section class="hero grano trazos-marino">
  <header class="barra"><img src="/marca/logo.png" alt="Grupo Guelaguetza"><nav><a href="#test">Test gratis</a><a href="#planes">Planes</a><a href="#eventos">Eventos</a><a href="#contacto">Contacto</a></nav><a href="#contacto" class="btn btn--marino">WhatsApp</a></header>
- <div class="izq"><h1>Tu marca <span class="foto"><img src="/assets/archivo/equipo-promotores-2015.jpg" alt=""></span><br>frente a la gente</h1>
+ <div class="izq"><h1>Tu marca <span class="foto"><img src="/assets/archivo/equipo-promotores-2015.jpg" alt=""></span><br><span class="linea">frente a la gente</span></h1>
  <p><b>Desde 1992 en León.</b> Mercadotecnia, eventos y promociones, y hoy también tu negocio en Google, en redes y en la inteligencia artificial.</p>
  <div><a href="#contacto" class="btn btn--marino">Haz el test gratis</a><a href="#contacto" class="btn btn--blanco">WhatsApp</a></div></div>
  <div class="der"><svg class="mosaico" viewBox="-160 -120 2100 1800" role="img" aria-label="La G de Guelaguetza armada con fotos de activaciones">
